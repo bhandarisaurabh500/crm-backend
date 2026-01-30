@@ -1,0 +1,82 @@
+{
+  "info": {
+    "name": "CRM Project API",
+    "description": "API collection for CRM Project with JWT authentication",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Register",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"username\":\"saurabh\",\"password\":\"Saurabh9730\",\"email\":\"bhandarisaurabh500@gmail.com\",\"role\":\"USER\"}"
+        },
+        "url": {
+          "raw": "http://localhost:8080/api/auth/register",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8080",
+          "path": ["api", "auth", "register"]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Login",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"username\":\"Saurabh\",\"password\":\"Saurabh9730\"}"
+        },
+        "url": {
+          "raw": "http://localhost:8080/api/auth/login",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8080",
+          "path": ["api", "auth", "login"]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Verify OTP",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/api/auth/verify-otp?email=bhandarisaurabh500@gmail.com&otp=123456",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8080",
+          "path": ["api", "auth", "verify-otp"],
+          "query": [
+            {
+              "key": "email",
+              "value": "bhandarisaurabh500@gmail.com"
+            },
+            {
+              "key": "otp",
+              "value": "123456"
+            }
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
